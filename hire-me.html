@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hire Me</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome & Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body id="top">
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container">
+          <a href="index.html" class="brand-logo">
+            <img
+              src="assets/images/logo.png"
+              class="portfolio-logo"
+              alt="Abul Kalam Azad Logo"
+            />
+            ABUL KALAM<span> AZAD</span>
+          </a>
+
+          <button
+            class="navbar-toggler border-0 shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto me-lg-3">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="skills.html">Skills</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="projects.html">Projects</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="experience.html">Experience</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <a
+              href="hire-me.html"
+              class="btn-hire-nav active"
+              aria-current="page"
+            >
+              <i class="bi bi-send-fill" aria-hidden="true"></i> Hire Me
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container pt-5 my-5">
+        <!-- Hire Form Section Start -->
+        <section class="overflow-x-hidden">
+          <div class="row justify-content-center pt-4">
+            <div class="col-lg-7">
+              <h1 class="fw-bold section-heading mb-3">
+                HIRE <span class="ms-2">ME</span>
+              </h1>
+              <p class="text-secondary mb-5">
+                Looking for a PHP Laravel Web Developer in Dhaka? Send a direct
+                hiring or interview inquiry below.
+              </p>
+
+              <div class="card hire-card p-1">
+                <div class="card-body">
+                  <form
+                    action="mailto:azad.kalam4772@gmail.com"
+                    method="post"
+                    enctype="text/plain"
+                    class="needs-validation"
+                    novalidate
+                  >
+                    <div class="mb-4">
+                      <label for="nameCompany" class="form-label fw-semibold">
+                        Your Name / Company Name
+                      </label>
+                      <input
+                        type="text"
+                        id="nameCompany"
+                        name="Name_or_Company"
+                        class="form-control"
+                        placeholder="Enter your name or company name"
+                        required
+                      />
+                      <div class="invalid-feedback">
+                        Please enter your name or company name.
+                      </div>
+                    </div>
+
+                    <div class="mb-4">
+                      <label for="emailInput" class="form-label fw-semibold">
+                        Your Email
+                      </label>
+                      <input
+                        type="email"
+                        id="emailInput"
+                        name="Email"
+                        class="form-control"
+                        placeholder="hr@company.com"
+                        required
+                      />
+                      <div class="invalid-feedback">
+                        Please enter a valid email address.
+                      </div>
+                    </div>
+
+                    <div class="mb-4">
+                      <label for="roleProject" class="form-label fw-semibold">
+                        Role / Project Type
+                      </label>
+                      <input
+                        type="text"
+                        id="roleProject"
+                        name="Role_or_Project"
+                        class="form-control"
+                        placeholder="Full stack web developer (PHP Laravel) / Web application"
+                        required
+                      />
+                      <div class="invalid-feedback">
+                        Please specify the role or project type.
+                      </div>
+                    </div>
+
+                    <!-- Hire Form Textarea -->
+                    <div class="mb-4">
+                      <label for="hire-textarea" class="form-label fw-semibold"
+                        >Message</label
+                      >
+                      <textarea
+                        id="hire-textarea"
+                        name="Message"
+                        rows="5"
+                        class="form-control"
+                        placeholder="Write job details or interview schedule..."
+                        required
+                      ></textarea>
+                      <div class="d-flex justify-content-between mt-1">
+                        <div
+                          class="invalid-feedback m-0"
+                          id="hire-textarea-feedback"
+                        >
+                          Please write your message or job details.
+                        </div>
+                        <small
+                          class="text-success ms-auto"
+                          id="hire-textarea-count"
+                        >
+                          0 / 120 words
+                        </small>
+                      </div>
+                    </div>
+
+                    <div class="d-flex justify-content-end">
+                      <button type="submit" class="btn lux-btn download-btn">
+                        <i
+                          class="fa-solid fa-paper-plane me-1"
+                          aria-hidden="true"
+                        ></i>
+                        <span class="ms-1">SEND MESSAGE</span>
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Hire Form Section End -->
+      </div>
+    </main>
+
+    <!-- Footer Start -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row gy-5 justify-content-between">
+          <div class="col-12 col-md-4 pe-lg-4">
+            <a class="brand-logo mb-3" href="#top">
+              <img
+                src="assets/images/logo.png"
+                class="portfolio-logo"
+                alt="Abul Kalam Azad Logo"
+              />
+              ABUL KALAM<span>AZAD</span>
+            </a>
+
+            <p class="footer-text mb-3">
+              PHP Laravel Developer building reliable, high-performance web
+              applications, RESTful APIs, and responsive interfaces with clean
+              architecture.
+            </p>
+
+            <div class="availability-pill mb-4">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for full-time roles &amp; select projects</span>
+            </div>
+          </div>
+
+          <!-- Navigation -->
+          <div class="col-12 col-md-4 col-lg-2">
+            <h2 class="footer-heading">Explore</h2>
+            <ul class="list-unstyled footer-links mb-0">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="skills.html">Skills</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="experience.html">Experience</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Capabilities -->
+          <div class="col-12 col-md-4 col-lg-3">
+            <h2 class="footer-heading">Capabilities</h2>
+            <ul class="list-unstyled footer-links mb-0">
+              <li><a href="skills.html">Laravel &amp; PHP Development</a></li>
+              <li><a href="skills.html">MySQL Schema &amp; Queries</a></li>
+              <li><a href="skills.html">JavaScript, React &amp; Vue.js</a></li>
+              <li><a href="skills.html">Bootstrap &amp; Responsive UI</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact & Location -->
+          <div class="col-md-4 col-lg-3">
+            <h2 class="footer-heading">Get in Touch</h2>
+            <ul class="list-unstyled footer-contact mb-3">
+              <li>
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                <span>Mirpur, Dhaka-1216, Bangladesh</span>
+              </li>
+              <li>
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                <a href="mailto:azad.kalam4772@gmail.com">
+                  azad.kalam4772@gmail.com
+                </a>
+              </li>
+              <li>
+                <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+                <a href="tel:+8801326538879">+880 1326-538879</a>
+              </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-2 mt-3">
+              <a
+                href="https://github.com/azad-kalam"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link"
+                aria-label="GitHub Profile"
+              >
+                <i class="bi bi-github" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://facebook.com/abulkalamazad.8879"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link"
+                aria-label="Facebook Profile"
+              >
+                <i class="bi bi-facebook" aria-hidden="true"></i>
+              </a>
+              <a
+                href="mailto:azad.kalam4772@gmail.com"
+                class="footer-social-link"
+                aria-label="Send Email"
+              >
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div
+          class="d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3 small footer-bottom"
+        >
+          <p class="mb-0">
+            &copy; <span id="currentYear">2026</span> Abul Kalam Azad. All
+            rights reserved.
+          </p>
+          <div class="d-flex align-items-center gap-4">
+            <span class="footer-meta">PHP &bull; Laravel &bull; MySQL</span>
+            <a href="#top" class="back-to-top">
+              Top <i class="bi bi-arrow-up-short" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/index.js"></script>
+  </body>
+</html>

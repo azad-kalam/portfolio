@@ -1,0 +1,1073 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body id="top">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+      <div class="container">
+        <a href="#top" class="brand-logo">
+          <img
+            src="assets/images/logo.png"
+            class="portfolio-logo"
+            alt="Abul Kalam Azad Logo"
+          />
+          ABUL KALAM<span> AZAD</span>
+        </a>
+
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto me-lg-3">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="skills.html">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="projects.html">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="experience.html">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <a href="hire-me.html" class="btn-hire-nav">
+            <i class="bi bi-send-fill" aria-hidden="true"></i> Hire Me
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+      <div class="hero-glow-circle"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-7">
+            <p class="hero-greeting">Hi, I'm</p>
+            <h1 class="hero-name">ABUL KALAM <span>AZAD</span></h1>
+            <h2 class="hero-role">
+              Full Stack Web Developer <span>PHP Laravel</span>
+            </h2>
+            <p class="hero-desc">
+              I build fast, modern, and user-friendly web applications with PHP
+              and Laravel. Clean architecture, relational databases, and
+              responsive interfaces—let's turn your idea into reality!
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="lux-btn project-btn">
+                <i class="fa-solid fa-eye"></i>
+                <span class="ms-1">VIEW PROJECTS</span>
+              </a>
+
+              <a href="#contact" class="lux-btn contact-btn">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <span class="ms-1">CONTACT ME</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-right-wrap hero-right-framed">
+              <div class="tech-stack-vertical tech-stack-framed">
+                <div class="tech-badge-item">
+                  <i
+                    class="bi bi-layers-fill text-danger"
+                    aria-hidden="true"
+                  ></i>
+                  <span>Laravel</span>
+                </div>
+
+                <div class="tech-badge-item">
+                  <div class="php-pill">php</div>
+                </div>
+
+                <div class="tech-badge-item">
+                  <div class="mysql-logo-box">My<span>SQL</span></div>
+                </div>
+              </div>
+              <div class="hero-media-frame">
+                <img
+                  src="assets/images/personal desk.jpeg"
+                  alt="Abul Kalam Azad portrait at desk"
+                  class="hero-portrait hero-portrait-framed img-personal"
+                />
+                <img
+                  src="assets/images/banner.png"
+                  alt="Abul Kalam Azad workspace banner"
+                  class="hero-portrait hero-portrait-framed img-office"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container py-4 py-md-5">
+        <!-- About Start -->
+        <section id="about" class="py-3 mb-5">
+          <div class="row gy-4 align-items-center mb-5">
+            <div class="col-md-4 text-center">
+              <div class="mx-auto">
+                <img
+                  src="assets/images/about.png"
+                  class="img-fluid rounded-4"
+                  alt="Abul Kalam Azad"
+                />
+              </div>
+            </div>
+
+            <div class="col-md-8">
+              <h2 class="fw-bold section-heading mb-3">
+                ABOUT <span>ME</span>
+              </h2>
+              <ul class="about-highlights list-unstyled mb-4">
+                <li class="about-highlight-row accent-blue">
+                  <span class="accent-tile">
+                    <i class="bi bi-person-badge-fill" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <strong>Name:</strong>
+                    <span>Abul Kalam Azad</span>
+                  </div>
+                </li>
+
+                <li class="about-highlight-row accent-indigo">
+                  <span class="accent-tile">
+                    <i class="bi bi-layers-fill" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <strong>Role:</strong>
+                    <span>
+                      Full Stack Web Developer (PHP Laravel) — architecting
+                      backend systems, relational databases, and responsive web
+                      interfaces
+                    </span>
+                  </div>
+                </li>
+
+                <li class="about-highlight-row accent-cyan">
+                  <span class="accent-tile">
+                    <i class="bi bi-cpu-fill" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <strong>Engineering Focus:</strong>
+                    <span>
+                      Building maintainable, end-to-end web applications with
+                      PHP, Laravel, MySQL, JavaScript, and modern UI frameworks
+                    </span>
+                  </div>
+                </li>
+
+                <li class="about-highlight-row accent-rose">
+                  <span class="accent-tile">
+                    <i class="bi bi-bullseye" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <strong>Career Objective:</strong>
+                    <span>
+                      Delivering high-impact software solutions in a
+                      growth-driven team with integrity, efficiency, and clear
+                      communication
+                    </span>
+                  </div>
+                </li>
+
+                <li class="about-highlight-row accent-emerald">
+                  <span class="accent-tile">
+                    <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <strong>Location:</strong>
+                    <span>
+                      Mirpur, Dhaka-1216, Bangladesh (Remote &amp; Relocation
+                      Ready)
+                    </span>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="d-flex justify-content-end gap-3">
+                <a href="#top" class="lux-btn send-btn">
+                  <i class="fa-solid fa-arrow-left"></i>
+                  <span class="ms-1">HOME</span>
+                </a>
+
+                <a
+                  href="https://github.com/azad-kalam"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lux-btn project-btn"
+                >
+                  <i class="bi bi-folder2-open" aria-hidden="true"></i>
+                  <span class="ms-1">EXPLORE PROJECTS</span>
+                </a>
+
+                <a
+                  href="javascript:void(0)"
+                  role="button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#resume_modal"
+                  class="lux-btn download-btn"
+                >
+                  <i class="fa-solid fa-download me-1" aria-hidden="true"></i>
+                  <span class="ms-1">DOWNLOAD RESUME</span>
+                </a>
+
+                <div
+                  class="modal fade"
+                  id="resume_modal"
+                  tabindex="-1"
+                  aria-hidden="true"
+                >
+                  <div
+                    class="modal-dialog modal-dialog-centered custom-cv-modal-dialog"
+                  >
+                    <div class="modal-content custom-cv-modal-content">
+                      <div class="modal-header d-flex justify-content-end">
+                        <button
+                          type="button"
+                          class="btn btn-outline-danger px-2 py-1"
+                          data-bs-dismiss="modal"
+                          aria-label="Close"
+                        >
+                          <span aria-hidden="true">&times;</span>
+                        </button>
+                      </div>
+
+                      <div
+                        class="modal-body d-flex flex-column justify-content-start mt-3"
+                        style="user-select: none; -webkit-user-select: none"
+                      >
+                        <div class="resume-slide-box">
+                          <span class="resume-slide-text">RESUME ACCESS</span>
+                        </div>
+
+                        <p class="small text-danger resume-slide-title my-4">
+                          You do not currently have permission to download this
+                          resume.
+                        </p>
+
+                        <p
+                          class="small text-success fw-bold resume-slide-title"
+                        >
+                          Please contact me...
+                        </p>
+                      </div>
+
+                      <div class="modal-footer">
+                        <button
+                          type="button"
+                          class="btn btn-outline-danger"
+                          data-bs-dismiss="modal"
+                        >
+                          close
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h2 class="fw-bold section-heading mb-4">
+            EDUCATION &amp; <span>CERTIFICATIONS</span>
+          </h2>
+
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="credential-panel">
+                <div class="d-flex align-items-center gap-2 mb-4">
+                  <span class="accent-tile bg-primary-subtle text-primary">
+                    <i
+                      class="fa-solid fa-graduation-cap"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <h3 class="h5 fw-bold mb-0">Education</h3>
+                </div>
+
+                <div class="d-flex flex-column gap-3">
+                  <div class="edu-entry">
+                    <div
+                      class="d-flex justify-content-between align-items-center gap-2 mb-1"
+                    >
+                      <strong class="text-dark">M.Sc in Mathematics</strong>
+                      <span
+                        class="badge rounded-pill bg-primary-subtle text-primary"
+                      >
+                        Ongoing
+                      </span>
+                    </div>
+                    <div class="text-secondary small">
+                      Govt. Bangla College (University of Dhaka)
+                    </div>
+                  </div>
+
+                  <div class="edu-entry graduated">
+                    <div
+                      class="d-flex justify-content-between align-items-center gap-2 mb-1"
+                    >
+                      <strong class="text-dark">B.Sc in Mathematics</strong>
+                      <span
+                        class="badge rounded-pill bg-success-subtle text-success"
+                      >
+                        Graduated
+                      </span>
+                    </div>
+                    <div class="text-secondary small">
+                      Govt. Bangla College (University of Dhaka)
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="credential-panel">
+                <div class="d-flex align-items-center gap-2 mb-4">
+                  <span class="accent-tile bg-success-subtle text-success">
+                    <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                  </span>
+                  <h3 class="h5 fw-bold mb-0">
+                    Certifications &amp; Programmes
+                  </h3>
+                </div>
+
+                <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                  <li class="cert-entry">
+                    <span class="accent-tile bg-primary-subtle text-primary">
+                      <i class="bi bi-code-slash" aria-hidden="true"></i>
+                    </span>
+                    <div class="small">
+                      <strong class="text-dark d-block mb-1">
+                        Web Application &amp; Development
+                      </strong>
+                      <span class="text-secondary">
+                        IsDB-BISEW IT Scholarship Programme
+                      </span>
+                    </div>
+                  </li>
+
+                  <li class="cert-entry">
+                    <span class="accent-tile bg-info-subtle text-info">
+                      <i class="bi bi-window-sidebar" aria-hidden="true"></i>
+                    </span>
+                    <div class="small">
+                      <strong class="text-dark d-block mb-1">Web Design</strong>
+                      <span class="text-secondary">
+                        Skills for Employment Investment Program (SEIP) | BITM
+                      </span>
+                    </div>
+                  </li>
+
+                  <li class="cert-entry">
+                    <span
+                      class="accent-tile bg-warning-subtle text-warning-emphasis"
+                    >
+                      <i class="bi bi-translate" aria-hidden="true"></i>
+                    </span>
+                    <div class="small">
+                      <strong class="text-dark d-block mb-1">
+                        Professional English Communication Skill
+                      </strong>
+                      <span class="text-secondary">
+                        Workplace Skills Development Academy New Zealand
+                      </span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- About End -->
+
+        <!-- Skills Start -->
+        <section id="skills" class="py-3 mb-5">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold section-heading m-0">MY <span>SKILLS</span></h2>
+          </div>
+          <div class="skills-grid mb-4">
+            <div class="skill-pill">
+              <i
+                class="devicon-laravel-original colored"
+                aria-hidden="true"
+              ></i>
+              Laravel
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-php-plain colored" aria-hidden="true"></i> PHP
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-mysql-original colored" aria-hidden="true"></i>
+              MySQL
+            </div>
+            <div class="skill-pill">
+              <i
+                class="devicon-javascript-plain colored"
+                aria-hidden="true"
+              ></i>
+              JavaScript
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-react-original colored" aria-hidden="true"></i>
+              React
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-vuejs-plain colored" aria-hidden="true"></i>
+              Vue.js
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-jquery-plain colored" aria-hidden="true"></i>
+              jQuery &amp; AJAX
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-bootstrap-plain colored" aria-hidden="true"></i>
+              Bootstrap
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-wordpress-plain colored" aria-hidden="true"></i>
+              WordPress
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-html5-plain colored" aria-hidden="true"></i>
+              HTML5
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-css3-plain colored" aria-hidden="true"></i> CSS3
+            </div>
+            <div class="skill-pill">
+              <i class="devicon-git-plain colored" aria-hidden="true"></i> Git
+              &amp; GitHub
+            </div>
+          </div>
+          <p class="text-success small mb-0">
+            <strong>Languages:</strong> Bangla (Native Language), English
+            (Professional Working Proficiency)
+          </p>
+        </section>
+        <!-- Skills End -->
+
+        <!-- Projects Start -->
+        <section id="projects" class="py-3 mb-5">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold section-heading m-0">
+              MY <span>PROJECTS</span>
+            </h2>
+
+            <a href="projects.html" class="lux-btn project-btn">
+              <i class="fa-solid fa-eye"></i>
+              <span class="ms-1">VIEW PROJECTS</span>
+            </a>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="project-card">
+                <div class="d-flex align-items-start gap-3 mb-3">
+                  <div class="project-thumb bg-primary">
+                    <i class="bi bi-cart3" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Multivendor Ecommerce</h3>
+                    <p class="text-secondary small mb-0">
+                      Custom Laravel e-commerce system with Admin, Vendor &amp;
+                      User dashboards, orders, discounts, shipping &amp; payment
+                      modules.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="pt-2 border-top d-flex align-items-center justify-content-center gap-3 small fw-semibold action-links"
+                >
+                  <a href="#" class="text-decoration-none text-primary"
+                    >Source Code</a
+                  >
+                  <span class="text-secondary" aria-hidden="true">|</span>
+                  <a href="#" class="text-decoration-none text-dark">Details</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="project-card">
+                <div class="d-flex align-items-start gap-3 mb-3">
+                  <div class="project-thumb bg-success">
+                    <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Kids Academy Website</h3>
+                    <p class="text-secondary small mb-0">
+                      Responsive institutional web portal for an English medium
+                      school focused on structured academics and admissions.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="pt-2 border-top d-flex align-items-center justify-content-center gap-3 small fw-semibold action-links"
+                >
+                  <a href="#" class="text-decoration-none text-primary"
+                    >Source Code</a
+                  >
+                  <span class="text-secondary" aria-hidden="true">|</span>
+                  <a href="#" class="text-decoration-none text-dark">Details</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="project-card">
+                <div class="d-flex align-items-start gap-3 mb-3">
+                  <div class="project-thumb bg-dark">
+                    <i class="bi bi-controller" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Guessing Game</h3>
+                    <p class="text-secondary small mb-0">
+                      Interactive browser guessing game engineered with attempt
+                      limits, instant feedback, and clean session reset logic.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="pt-2 border-top d-flex align-items-center justify-content-center gap-3 small fw-semibold action-links"
+                >
+                  <a href="#" class="text-decoration-none text-primary"
+                    >Source Code</a
+                  >
+                  <span class="text-secondary" aria-hidden="true">|</span>
+                  <a href="#" class="text-decoration-none text-dark">Details</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Projects End -->
+
+        <!-- Experience Start -->
+        <section id="experience" class="py-3 mb-5">
+          <div class="mb-4">
+            <h2 class="fw-bold section-heading m-0">
+              MY <span>EXPERIENCE</span>
+            </h2>
+          </div>
+
+          <div
+            class="row g-4 align-items-stretch position-relative exp-carousel-swap-row"
+          >
+            <div class="col-md-6 exp-col-left">
+              <div class="exp-card h-100" data-swap-role="dev">
+                <h3 class="h5 fw-bold mb-2 card-title-text">
+                  Web Design &amp; Development
+                </h3>
+                <p class="card-subtitle mb-3">Full Stack Web Developer</p>
+                <p class="card-desc mb-3">
+                  Experienced in building responsive, dynamic, and user-friendly
+                  web applications from scratch. Worked across multiple
+                  organizations handling both frontend interfaces and backend
+                  architecture.
+                </p>
+                <div class="tech-tags mt-auto">
+                  <span>PHP</span>
+                  <span>Laravel</span>
+                  <span>JavaScript</span>
+                  <span>jQuery</span>
+                  <span>AJAX</span>
+                  <span>MySQL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 exp-col-right">
+              <div class="exp-card h-100" data-swap-role="trainer">
+                <h3 class="h5 fw-bold mb-2 card-title-text">Web Trainer</h3>
+                <p class="card-subtitle mb-3">Instructor &amp; Mentor</p>
+                <p class="card-desc mb-3">
+                  Dedicated instructor mentoring aspiring developers in modern
+                  web technologies. Focused on hands-on project building, clean
+                  coding practices, and industry-ready problem solving across
+                  reputed institutes.
+                </p>
+                <div class="tech-tags mt-auto">
+                  <span>Full-Stack Training</span>
+                  <span>Live Projects</span>
+                  <span>Code Review</span>
+                  <span>Mentorship</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Experience End -->
+
+        <!-- Contact Start -->
+        <section id="contact" class="py-3">
+          <div class="py-3">
+            <h1 class="section-title">CONTACT <span>ME</span></h1>
+            <p class="section-subtitle">
+              Whether you are looking to hire a dedicated PHP Laravel developer
+              for a full-time role, commission a custom web application, or
+              explore a technical collaboration, I would be glad to connect.
+              Share your project goals, role details, or questions using the
+              form below, and I will respond promptly with thoughtful next
+              steps.
+            </p>
+          </div>
+
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-6">
+              <div class="row gy-4 mb-4">
+                <div class="col-md-6">
+                  <div class="door-slide-card">
+                    <div class="info-box door-slide-reveal">
+                      <i
+                        class="bi bi-telephone main-icon"
+                        aria-hidden="true"
+                      ></i>
+                      <h3>Call Me</h3>
+                      <p class="my-2">
+                        <a href="tel:+8801326538879" class="contact-link">
+                          +880 1326-538879
+                        </a>
+                      </p>
+                      <span class="text-muted small"
+                        >Available this contact</span
+                      >
+                    </div>
+
+                    <div class="info-box door-slide-panel">
+                      <i
+                        class="bi bi-telephone main-icon"
+                        aria-hidden="true"
+                      ></i>
+                      <h3>Call Me</h3>
+                      <p class="my-2">
+                        <a href="tel:+8801326538879" class="contact-link">
+                          +880 1326-538879
+                        </a>
+                      </p>
+                      <span class="text-muted small"
+                        >Available this contact</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="door-slide-card">
+                    <div class="info-box door-slide-reveal">
+                      <i
+                        class="bi bi-envelope main-icon"
+                        aria-hidden="true"
+                      ></i>
+                      <h3>Email Me</h3>
+                      <p class="my-2">
+                        <a
+                          href="mailto:azad.kalam4772@gmail.com"
+                          class="contact-link"
+                        >
+                          azad.kalam4772@gmail.com
+                        </a>
+                      </p>
+                      <span class="text-muted small">24/7 Online Support</span>
+                    </div>
+
+                    <div class="info-box door-slide-panel">
+                      <i
+                        class="bi bi-envelope main-icon"
+                        aria-hidden="true"
+                      ></i>
+                      <h3>Email Me</h3>
+                      <p class="my-2">
+                        <a
+                          href="mailto:azad.kalam4772@gmail.com"
+                          class="contact-link"
+                        >
+                          azad.kalam4772@gmail.com
+                        </a>
+                      </p>
+                      <span class="text-muted small">24/7 Online Support</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row gy-4">
+                <div class="col-md-6">
+                  <div class="door-slide-card">
+                    <div class="info-box door-slide-reveal">
+                      <i
+                        class="bi bi-chat-dots main-icon"
+                        aria-hidden="true"
+                      ></i>
+                      <h3 class="my-2">Let's Connect</h3>
+                      <p>Direct chat or hire for freelance:</p>
+                      <div class="quick-connect-btns">
+                        <a
+                          href="https://facebook.com"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="social-btn fb"
+                          title="Facebook"
+                          aria-label="Facebook"
+                        >
+                          <i class="bi bi-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a
+                          href="https://wa.me/8801326538879"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="social-btn wa"
+                          title="WhatsApp"
+                          aria-label="WhatsApp"
+                        >
+                          <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                        </a>
+                        <a href="hire-me.html" class="btn-hire-card">Hire Me</a>
+                      </div>
+                    </div>
+
+                    <div class="info-box door-slide-panel">
+                      <i
+                        class="bi bi-chat-dots main-icon"
+                        aria-hidden="true"
+                      ></i>
+                      <h3 class="my-2">Let's Connect</h3>
+                      <p>Direct chat or hire for freelance:</p>
+                      <div class="quick-connect-btns">
+                        <a
+                          href="https://facebook.com"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="social-btn fb"
+                          title="Facebook"
+                          aria-label="Facebook"
+                        >
+                          <i class="bi bi-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a
+                          href="https://wa.me/8801326538879"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="social-btn wa"
+                          title="WhatsApp"
+                          aria-label="WhatsApp"
+                        >
+                          <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                        </a>
+                        <a href="hire-me.html" class="btn-hire-card">Hire Me</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="door-slide-card">
+                    <div class="info-box door-slide-reveal">
+                      <i class="bi bi-geo-alt main-icon" aria-hidden="true"></i>
+                      <h3 class="my-2">Address</h3>
+                      <p class="mb-2">
+                        West Shewrapara, Mirpur,<br />Dhaka-1216, Bangladesh
+                      </p>
+                      <small class="text-info"
+                        >Remote &amp; Relocation Ready</small
+                      >
+                    </div>
+
+                    <div class="info-box door-slide-panel">
+                      <i class="bi bi-geo-alt main-icon" aria-hidden="true"></i>
+                      <h3 class="my-2">Address</h3>
+                      <p class="mb-2">
+                        West Shewrapara, Mirpur,<br />Dhaka-1216, Bangladesh
+                      </p>
+                      <small class="text-info"
+                        >Remote &amp; Relocation Ready</small
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <form
+                action="#"
+                method="post"
+                class="php-email-form needs-validation"
+                id="portfolioContactForm"
+                novalidate
+              >
+                <h3 class="h4 fw-bold mb-3">Send a Message</h3>
+                <div class="row gy-3">
+                  <!-- Name Field -->
+                  <div class="col-md-6">
+                    <label for="nameInput" class="form-label fw-medium">
+                      Name <span class="text-danger">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="nameInput"
+                      name="name"
+                      class="form-control"
+                      placeholder="Enter Your Name"
+                      required
+                    />
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+
+                  <!-- Email Field -->
+                  <div class="col-md-6">
+                    <label for="emailInput" class="form-label fw-medium">
+                      Email <span class="text-danger">*</span>
+                    </label>
+                    <input
+                      type="email"
+                      id="emailInput"
+                      name="email"
+                      class="form-control"
+                      placeholder="Enter Your Email"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Please enter your active email.
+                    </div>
+                  </div>
+
+                  <!-- Subject Field -->
+                  <div class="col-md-12">
+                    <label for="subjectInput" class="form-label fw-medium">
+                      Subject <span class="text-danger">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="subjectInput"
+                      name="subject"
+                      class="form-control"
+                      placeholder="Enter Your Subject"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Please enter main subject.
+                    </div>
+                  </div>
+
+                  <!-- Message Field (Max 120 Words Validation) -->
+                  <div class="col-md-12">
+                    <label for="messageInput" class="form-label fw-medium">
+                      Message <span class="text-danger">*</span>
+                    </label>
+                    <textarea
+                      id="messageInput"
+                      name="message"
+                      class="form-control"
+                      rows="5"
+                      placeholder="Maximum Allowed 120 Words."
+                      required
+                    ></textarea>
+                    <div class="invalid-feedback">
+                      Please enter your message (maximum 120 words).
+                    </div>
+                    <div class="form-text text-end" id="wordCountText">
+                      0 / 120 words
+                    </div>
+                  </div>
+
+                  <!-- Submit Button -->
+                  <div class="col-12">
+                    <button
+                      type="submit"
+                      class="d-flex ms-auto btn lux-btn download-btn"
+                    >
+                      <i
+                        class="fa-solid fa-paper-plane me-1"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="ms-1">SEND MESSAGE</span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+        <!-- Contact End -->
+      </div>
+    </main>
+
+    <!-- Footer Start -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row gy-5 justify-content-between">
+          <div class="col-12 col-md-4 pe-lg-4">
+            <a class="brand-logo mb-3" href="#top">
+              <img
+                src="assets/images/logo.png"
+                class="portfolio-logo"
+                alt="Abul Kalam Azad Logo"
+              />
+              ABUL KALAM<span>AZAD</span>
+            </a>
+
+            <p class="footer-text mb-3">
+              PHP Laravel Developer building reliable, high-performance web
+              applications, RESTful APIs, and responsive interfaces with clean
+              architecture.
+            </p>
+
+            <div class="availability-pill mb-4">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for full-time roles &amp; select projects</span>
+            </div>
+          </div>
+
+          <!-- Navigation -->
+          <div class="col-12 col-md-4 col-lg-2">
+            <h2 class="footer-heading">Explore</h2>
+            <ul class="list-unstyled footer-links mb-0">
+              <li><a href="#top">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Capabilities -->
+          <div class="col-12 col-md-4 col-lg-3">
+            <h2 class="footer-heading">Capabilities</h2>
+            <ul class="list-unstyled footer-links mb-0">
+              <li><a href="#skills">Laravel &amp; PHP Development</a></li>
+              <li><a href="#skills">MySQL Schema &amp; Queries</a></li>
+              <li><a href="#skills">JavaScript, React &amp; Vue.js</a></li>
+              <li><a href="#skills">Bootstrap &amp; Responsive UI</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact & Location -->
+          <div class="col-md-4 col-lg-3">
+            <h2 class="footer-heading">Get in Touch</h2>
+            <ul class="list-unstyled footer-contact mb-3">
+              <li>
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                <span>Mirpur, Dhaka-1216, Bangladesh</span>
+              </li>
+              <li>
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                <a href="mailto:azad.kalam4772@gmail.com">
+                  azad.kalam4772@gmail.com
+                </a>
+              </li>
+              <li>
+                <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+                <a href="tel:+8801326538879">+880 1326-538879</a>
+              </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-2 mt-3">
+              <a
+                href="https://github.com/azad-kalam"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link"
+                aria-label="GitHub Profile"
+              >
+                <i class="bi bi-github" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://facebook.com/abulkalamazad.8879"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link"
+                aria-label="Facebook Profile"
+              >
+                <i class="bi bi-facebook" aria-hidden="true"></i>
+              </a>
+              <a
+                href="mailto:azad.kalam4772@gmail.com"
+                class="footer-social-link"
+                aria-label="Send Email"
+              >
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div
+          class="d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3 small footer-bottom"
+        >
+          <p class="mb-0">
+            &copy; <span id="currentYear">2026</span> Abul Kalam Azad. All
+            rights reserved.
+          </p>
+          <div class="d-flex align-items-center gap-4">
+            <span class="footer-meta">PHP &bull; Laravel &bull; MySQL</span>
+            <a href="#top" class="back-to-top">
+              Top <i class="bi bi-arrow-up-short" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/index.js"></script>
+  </body>
+</html>
