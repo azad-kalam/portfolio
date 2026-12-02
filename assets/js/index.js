@@ -1,12 +1,13 @@
 $(function () {
   "use strict";
-  // 1. HIRE ME CARD ENTRANCE TRANSITION
+  // HIRE ME CARD ENTRANCE TRANSITION START HERE
   const $hireCard = $(".hire-card");
   if ($hireCard.length) {
     setTimeout(() => $hireCard.addClass("carousel-active"), 150);
   }
+  // HIRE ME CARD ENTRANCE TRANSITION START HERE
 
-  // 2. EXPERIENCE CARD SWAP (Parallel Slide & Anti-Jitter)
+  // EXPERIENCE CARD SWAP (Parallel Slide & Anti-Jitter) START HERE
   const $row = $(".exp-carousel-swap-row");
   const $devCard = $('[data-swap-role="dev"]');
   const $trainerCard = $('[data-swap-role="trainer"]');
@@ -94,8 +95,9 @@ $(function () {
 
   measureDistance();
   $(window).on("resize", measureDistance);
+  // EXPERIENCE CARD SWAP (Parallel Slide & Anti-Jitter) END HERE
 
-  // 3. GLOBAL TEXTAREA WORD LIMIT VALIDATION (Max 120 Words, ID-Based)
+  // GLOBAL TEXTAREA WORD LIMIT VALIDATION START HERE
   const MAX_WORDS = 120;
   function validateTextarea($textarea) {
     const textarea = $textarea[0];
@@ -165,8 +167,9 @@ $(function () {
       });
     }
   });
+  // GLOBAL TEXTAREA WORD LIMIT VALIDATION START HERE
 
-  // 4. BOOTSTRAP FORM VALIDATION
+  // BOOTSTRAP FORM VALIDATION START HERE
   $(".needs-validation").on("submit", function (event) {
     const form = this;
     $(form)
@@ -182,4 +185,5 @@ $(function () {
 
     $(form).addClass("was-validated");
   });
+  // BOOTSTRAP FORM VALIDATION END HERE
 });
